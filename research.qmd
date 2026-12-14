@@ -53,13 +53,26 @@ With Isloil Ismoilov.
 ::: {.paper}
 ### When Do Mutual Recognition Agreements Promote Trade?: Evidence from Two-Phase MRAs
 
-With Inae Heo.
+With Inae Heo.\
+*Applied Economics Letters*, Revise & Resubmit.
 :::
 
 ::: {.paper}
 ### Beyond Tariffs: The Trade Restrictiveness of U.S. Non-Tariff Measures on China during the Trade War
 
 With Qian Liu.
+:::
+
+::: {.paper}
+### Aid for Trade and Recipients' Exports to Donor Markets: Does the Modality of Aid Matter?
+
+With Yoonsun Hur.
+:::
+
+::: {.paper}
+### Policy Uncertainty and Multinational Activity: Evidence from Korean Manufacturing Firms
+
+With Yeongjin Choi.
 :::
 
 ## Work in progress
